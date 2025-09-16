@@ -1,0 +1,58 @@
+{
+	"info": {
+		"_postman_id": "f404148d-c9e8-4931-ae6a-d08574b52437",
+		"name": "Workia Challenge",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "43391650",
+		"_collection_link": "https://kevinpineda-9356974.postman.co/workspace/Kevin-Pineda's-Workspace~d7b3ce28-66b8-431b-8e47-b502a80817d2/collection/43391650-f404148d-c9e8-4931-ae6a-d08574b52437?action=share&source=collection_link&creator=43391650"
+	},
+	"item": [
+		{
+			"name": "Pedido OK",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"nombre\": \"Test Test\",\r\n    \"email\": \"test@example.com\",\r\n    \"productos\": [\r\n        {\r\n            \"nombre\": \"telefono\",\r\n            \"cantidad\": 3,\r\n            \"precioUnitario\": 3210\r\n        },\r\n        {\r\n            \"nombre\": \"notebook\",\r\n            \"cantidad\": 2,\r\n            \"precioUnitario\": 2500\r\n        }\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/pedidos",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"pedidos"
+					]
+				},
+				"description": "Generated from cURL: curl -X POST http://localhost:8080/journey \\\r\n-H \"Content-Type: application/json\" \\\r\n-d '{\r\n  \"id\": 1,\r\n  \"people\": 4\r\n}'"
+			},
+			"response": []
+		}
+	]
+}
